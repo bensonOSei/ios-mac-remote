@@ -10,9 +10,23 @@
 		72CA39D82EA86A1E00B8D21D /* MacRemoteController.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacRemoteController.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		72CA39F32EA86E8600B8D21D /* Exceptions for "MacRemoteController" folder in "MacRemoteController" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				Untitled.swift,
+			);
+			target = 72CA39D72EA86A1E00B8D21D /* MacRemoteController */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		72CA39DA2EA86A1E00B8D21D /* MacRemoteController */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				72CA39F32EA86E8600B8D21D /* Exceptions for "MacRemoteController" folder in "MacRemoteController" target */,
+			);
 			path = MacRemoteController;
 			sourceTree = "<group>";
 		};
@@ -256,6 +270,9 @@
 				DEVELOPMENT_TEAM = C8QYWXLPW3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MacRemoteController/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Mac Remote Control uses Face ID to authenticate sensitive actions.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Mac Remote Control needs access to your local network to discover and connect to your Mac.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +305,9 @@
 				DEVELOPMENT_TEAM = C8QYWXLPW3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MacRemoteController/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Mac Remote Control uses Face ID to authenticate sensitive actions.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Mac Remote Control needs access to your local network to discover and connect to your Mac.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
